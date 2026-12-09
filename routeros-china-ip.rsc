@@ -1,5 +1,5 @@
 # RouterOS v7 中国 IP 路由表脚本
-# 生成时间: 2026年 12月08日 Tuesday 14时58分25秒 UTC
+# 生成时间: 2026年 12月09日 Wednesday 01时08分05秒 UTC
 # 数据源: https://raw.githubusercontent.com/misakaio/chnroutes2/refs/heads/master/chnroutes.txt
 # 网关: pppoe-out1
 /ip route remove [find where comment~"China Route"]
@@ -363,7 +363,6 @@ add dst-address=43.255.84.0/22 gateway=pppoe-out1 comment="China Route: 43.255.8
 add dst-address=43.255.96.0/22 gateway=pppoe-out1 comment="China Route: 43.255.96.0/22"
 add dst-address=43.255.184.0/22 gateway=pppoe-out1 comment="China Route: 43.255.184.0/22"
 add dst-address=43.255.200.0/22 gateway=pppoe-out1 comment="China Route: 43.255.200.0/22"
-add dst-address=43.255.212.0/22 gateway=pppoe-out1 comment="China Route: 43.255.212.0/22"
 add dst-address=43.255.224.0/22 gateway=pppoe-out1 comment="China Route: 43.255.224.0/22"
 add dst-address=45.12.88.0/24 gateway=pppoe-out1 comment="China Route: 45.12.88.0/24"
 add dst-address=45.12.90.0/24 gateway=pppoe-out1 comment="China Route: 45.12.90.0/24"
@@ -1253,7 +1252,6 @@ add dst-address=103.227.120.0/22 gateway=pppoe-out1 comment="China Route: 103.22
 add dst-address=103.227.136.0/22 gateway=pppoe-out1 comment="China Route: 103.227.136.0/22"
 add dst-address=103.227.228.0/22 gateway=pppoe-out1 comment="China Route: 103.227.228.0/22"
 add dst-address=103.228.136.0/22 gateway=pppoe-out1 comment="China Route: 103.228.136.0/22"
-add dst-address=103.228.160.0/22 gateway=pppoe-out1 comment="China Route: 103.228.160.0/22"
 add dst-address=103.228.204.0/23 gateway=pppoe-out1 comment="China Route: 103.228.204.0/23"
 add dst-address=103.228.208.0/22 gateway=pppoe-out1 comment="China Route: 103.228.208.0/22"
 add dst-address=103.228.228.0/23 gateway=pppoe-out1 comment="China Route: 103.228.228.0/23"
@@ -2508,7 +2506,6 @@ add dst-address=132.237.134.0/24 gateway=pppoe-out1 comment="China Route: 132.23
 add dst-address=133.226.32.0/20 gateway=pppoe-out1 comment="China Route: 133.226.32.0/20"
 add dst-address=134.175.0.0/16 gateway=pppoe-out1 comment="China Route: 134.175.0.0/16"
 add dst-address=138.252.72.0/23 gateway=pppoe-out1 comment="China Route: 138.252.72.0/23"
-add dst-address=139.5.60.0/22 gateway=pppoe-out1 comment="China Route: 139.5.60.0/22"
 add dst-address=139.9.0.0/18 gateway=pppoe-out1 comment="China Route: 139.9.0.0/18"
 add dst-address=139.9.64.0/19 gateway=pppoe-out1 comment="China Route: 139.9.64.0/19"
 add dst-address=139.9.96.0/23 gateway=pppoe-out1 comment="China Route: 139.9.96.0/23"
@@ -2647,11 +2644,8 @@ add dst-address=156.232.10.0/23 gateway=pppoe-out1 comment="China Route: 156.232
 add dst-address=157.0.0.0/16 gateway=pppoe-out1 comment="China Route: 157.0.0.0/16"
 add dst-address=157.10.35.0/24 gateway=pppoe-out1 comment="China Route: 157.10.35.0/24"
 add dst-address=157.10.112.0/23 gateway=pppoe-out1 comment="China Route: 157.10.112.0/23"
-add dst-address=157.15.104.0/23 gateway=pppoe-out1 comment="China Route: 157.15.104.0/23"
 add dst-address=157.18.0.0/16 gateway=pppoe-out1 comment="China Route: 157.18.0.0/16"
-add dst-address=157.20.246.0/23 gateway=pppoe-out1 comment="China Route: 157.20.246.0/23"
 add dst-address=157.61.0.0/16 gateway=pppoe-out1 comment="China Route: 157.61.0.0/16"
-add dst-address=157.66.164.0/23 gateway=pppoe-out1 comment="China Route: 157.66.164.0/23"
 add dst-address=157.119.28.0/22 gateway=pppoe-out1 comment="China Route: 157.119.28.0/22"
 add dst-address=157.119.172.0/22 gateway=pppoe-out1 comment="China Route: 157.119.172.0/22"
 add dst-address=157.119.252.0/22 gateway=pppoe-out1 comment="China Route: 157.119.252.0/22"
@@ -2665,9 +2659,6 @@ add dst-address=158.140.255.0/24 gateway=pppoe-out1 comment="China Route: 158.14
 add dst-address=159.27.0.0/16 gateway=pppoe-out1 comment="China Route: 159.27.0.0/16"
 add dst-address=159.75.0.0/16 gateway=pppoe-out1 comment="China Route: 159.75.0.0/16"
 add dst-address=159.226.0.0/16 gateway=pppoe-out1 comment="China Route: 159.226.0.0/16"
-add dst-address=160.19.76.0/23 gateway=pppoe-out1 comment="China Route: 160.19.76.0/23"
-add dst-address=160.19.208.0/23 gateway=pppoe-out1 comment="China Route: 160.19.208.0/23"
-add dst-address=160.19.210.0/24 gateway=pppoe-out1 comment="China Route: 160.19.210.0/24"
 add dst-address=160.20.18.0/23 gateway=pppoe-out1 comment="China Route: 160.20.18.0/23"
 add dst-address=160.22.188.0/24 gateway=pppoe-out1 comment="China Route: 160.22.188.0/24"
 add dst-address=160.25.194.0/23 gateway=pppoe-out1 comment="China Route: 160.25.194.0/23"
@@ -3689,6 +3680,7 @@ add dst-address=220.154.0.0/20 gateway=pppoe-out1 comment="China Route: 220.154.
 add dst-address=220.154.16.0/22 gateway=pppoe-out1 comment="China Route: 220.154.16.0/22"
 add dst-address=220.154.64.0/20 gateway=pppoe-out1 comment="China Route: 220.154.64.0/20"
 add dst-address=220.154.80.0/22 gateway=pppoe-out1 comment="China Route: 220.154.80.0/22"
+add dst-address=220.154.84.0/23 gateway=pppoe-out1 comment="China Route: 220.154.84.0/23"
 add dst-address=220.154.116.0/23 gateway=pppoe-out1 comment="China Route: 220.154.116.0/23"
 add dst-address=220.154.128.0/20 gateway=pppoe-out1 comment="China Route: 220.154.128.0/20"
 add dst-address=220.154.147.0/24 gateway=pppoe-out1 comment="China Route: 220.154.147.0/24"

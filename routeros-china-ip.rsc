@@ -1,5 +1,5 @@
 # RouterOS v7 中国 IP 路由表脚本
-# 生成时间: 2026年 12月23日 Wednesday 04时57分08秒 UTC
+# 生成时间: 2026年 12月23日 Wednesday 11时56分38秒 UTC
 # 数据源: https://raw.githubusercontent.com/misakaio/chnroutes2/refs/heads/master/chnroutes.txt
 # 网关: pppoe-out1
 /ip route remove [find where comment~"China Route"]
@@ -1042,8 +1042,6 @@ add dst-address=103.105.0.0/22 gateway=pppoe-out1 comment="China Route: 103.105.
 add dst-address=103.105.12.0/22 gateway=pppoe-out1 comment="China Route: 103.105.12.0/22"
 add dst-address=103.105.180.0/22 gateway=pppoe-out1 comment="China Route: 103.105.180.0/22"
 add dst-address=103.105.184.0/22 gateway=pppoe-out1 comment="China Route: 103.105.184.0/22"
-add dst-address=103.105.200.0/23 gateway=pppoe-out1 comment="China Route: 103.105.200.0/23"
-add dst-address=103.105.202.0/24 gateway=pppoe-out1 comment="China Route: 103.105.202.0/24"
 add dst-address=103.105.220.0/22 gateway=pppoe-out1 comment="China Route: 103.105.220.0/22"
 add dst-address=103.106.36.0/22 gateway=pppoe-out1 comment="China Route: 103.106.36.0/22"
 add dst-address=103.106.252.0/22 gateway=pppoe-out1 comment="China Route: 103.106.252.0/22"

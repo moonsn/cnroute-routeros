@@ -1,5 +1,5 @@
 # RouterOS v7 中国 IP 路由表脚本
-# 生成时间: 2026年 12月31日 Thursday 07时30分20秒 UTC
+# 生成时间: 2026年 12月31日 Thursday 15时50分29秒 UTC
 # 数据源: https://raw.githubusercontent.com/misakaio/chnroutes2/refs/heads/master/chnroutes.txt
 # 网关: pppoe-out1
 /ip route remove [find where comment~"China Route"]
@@ -846,7 +846,6 @@ add dst-address=103.30.148.0/24 gateway=pppoe-out1 comment="China Route: 103.30.
 add dst-address=103.30.151.0/24 gateway=pppoe-out1 comment="China Route: 103.30.151.0/24"
 add dst-address=103.31.200.0/22 gateway=pppoe-out1 comment="China Route: 103.31.200.0/22"
 add dst-address=103.35.104.0/22 gateway=pppoe-out1 comment="China Route: 103.35.104.0/22"
-add dst-address=103.35.254.0/24 gateway=pppoe-out1 comment="China Route: 103.35.254.0/24"
 add dst-address=103.36.36.0/22 gateway=pppoe-out1 comment="China Route: 103.36.36.0/22"
 add dst-address=103.36.63.0/24 gateway=pppoe-out1 comment="China Route: 103.36.63.0/24"
 add dst-address=103.36.96.0/22 gateway=pppoe-out1 comment="China Route: 103.36.96.0/22"
@@ -1489,7 +1488,7 @@ add dst-address=110.173.192.0/19 gateway=pppoe-out1 comment="China Route: 110.17
 add dst-address=110.176.0.0/12 gateway=pppoe-out1 comment="China Route: 110.176.0.0/12"
 add dst-address=110.199.0.0/16 gateway=pppoe-out1 comment="China Route: 110.199.0.0/16"
 add dst-address=110.203.0.0/23 gateway=pppoe-out1 comment="China Route: 110.203.0.0/23"
-add dst-address=110.211.0.0/23 gateway=pppoe-out1 comment="China Route: 110.211.0.0/23"
+add dst-address=110.211.0.0/22 gateway=pppoe-out1 comment="China Route: 110.211.0.0/22"
 add dst-address=110.218.0.0/15 gateway=pppoe-out1 comment="China Route: 110.218.0.0/15"
 add dst-address=110.228.0.0/14 gateway=pppoe-out1 comment="China Route: 110.228.0.0/14"
 add dst-address=110.236.0.0/15 gateway=pppoe-out1 comment="China Route: 110.236.0.0/15"
